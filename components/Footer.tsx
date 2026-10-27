@@ -78,7 +78,7 @@ export default function Footer() {
                 </a>
               </li>
               <li className="">
-                <a href="https://docs.google.com/document/d/1gyN8gVla-tdp6XcclLqUu51d1i73Hf9JweZDYhCFzPs/edit?usp=sharing" className="text-gray-400 hover:text-gray-100">
+                <a href="https://docs.google.com/document/d/1NscRwvr5fM4rLjHQthRZbqd-dC6zHBso__qJy_LKTVo/edit?usp=sharing" className="text-gray-400 hover:text-gray-100">
                   Constitution
                 </a>
               </li>
