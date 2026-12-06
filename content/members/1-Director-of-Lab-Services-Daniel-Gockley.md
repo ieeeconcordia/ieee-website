@@ -5,8 +5,7 @@ teams_role:
   - Director
 teams:
   - Lab Services
-name: Adam Benhamou
+name: Daniel Gockley
 email: info@ieeeconcordia.ca
-program: COEN
+linkedin: 'https://www.linkedin.com/in/daniel-gockley-2b588a34b/'
 ---
-

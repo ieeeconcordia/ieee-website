@@ -6,8 +6,6 @@ teams_role:
 teams:
   - Marketing
 name: Farah Benyoucef
-email: Farah05cs@gmail.com
-program: COMP
-linkedin: 'https://www.linkedin.com/in/farah-benyoucef-05395a338'
+email: info@ieeeconcordia.ca
+linkedin: 'https://www.linkedin.com/in/farah-benyoucef-05395a338/'
 ---
-

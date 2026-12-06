@@ -63,7 +63,7 @@ export async function getEvents() {
 }
 
 export async function getMembers() {
-  const memberResponse = await client.queries.memberConnection();
+  const memberResponse = await client.queries.memberConnection({ first: 500 });
   const members = memberResponse.data?.memberConnection.edges;
   if (!members) return;
   const memberArray: any[] = [];

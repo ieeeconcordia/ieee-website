@@ -5,8 +5,8 @@ teams_role:
   - Director
 teams:
   - Projects
-name: Sepehr Ghasemzadeh-Moghaddam
+name: Hanish
 email: info@ieeeconcordia.ca
-program: COEN
+linkedin: 'https://www.linkedin.com/in/sai-hanish-pagadala-a21599379/'
+github: 'https://github.com/hanishPagadala/'
 ---
-

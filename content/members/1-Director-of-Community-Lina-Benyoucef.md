@@ -5,8 +5,6 @@ teams_role:
   - Director
 teams:
   - Community
-name: Chris Fardeau
-email: info@ieeeconcordia.ca
-program: ELEC
+name: Lina Benyoucef
+email: linabenyoucef20005@gmail.com
 ---
-

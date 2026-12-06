@@ -1,12 +1,10 @@
 ---
 image: /avatar.webp
-role: Director of Academics
+role: Director of Lab Services
 teams_role:
   - Director
 teams:
-  - Academics
-name: Sarvesh Sai Rajesh
+  - Lab Services
+name: Vivian Tellili
 email: info@ieeeconcordia.ca
-program: COEN
 ---
-

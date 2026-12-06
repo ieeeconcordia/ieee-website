@@ -5,8 +5,7 @@ teams_role:
   - Director
 teams:
   - Community
-name: Mohamed Mrani Alaoui
-email: info@ieeeconcordia.ca
-program: COEN
+name: Yauvani Dabee
+email: yauvani.db@gmail.com
+linkedin: 'https://www.linkedin.com/in/yauvani-dabee'
 ---
-

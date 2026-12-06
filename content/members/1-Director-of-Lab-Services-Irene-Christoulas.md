@@ -5,8 +5,7 @@ teams_role:
   - Director
 teams:
   - Lab Services
-name: Caline Kilejian
-email: info@ieeeconcordia.ca
-program: COEN
+name: Irene Christoulas
+email: irini.christoulas@gmail.com
+github: 'https://github.com/citisenkane'
 ---
-

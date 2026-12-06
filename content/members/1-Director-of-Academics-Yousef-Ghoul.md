@@ -5,8 +5,6 @@ teams_role:
   - Director
 teams:
   - Academics
-name: Chad-Dylan Pierre
-email: info@ieeeconcordia.ca
-program: ELEC
+name: Yousef Ghoul
+email: fufehamed@gmail.com
 ---
-
