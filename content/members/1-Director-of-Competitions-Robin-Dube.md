@@ -5,8 +5,7 @@ teams_role:
   - Director
 teams:
   - Competitions
-name: Le Van Matthew Tran
-email: competitionsdirector@ieeeconcordia.ca
-program: ELEC
+name: Robin Dubé
+email: info@ieeeconcordia.ca
+linkedin: 'https://www.linkedin.com/in/robin-dube-elec'
 ---
-

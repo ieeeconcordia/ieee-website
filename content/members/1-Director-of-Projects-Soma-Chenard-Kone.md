@@ -5,8 +5,8 @@ teams_role:
   - Director
 teams:
   - Projects
-name: Mohamed Taha Charrat
+name: Soma Chénard-Koné
 email: info@ieeeconcordia.ca
-program: COEN
+linkedin: 'https://www.linkedin.com/in/soma-chenardkone/'
+github: 'https://github.com/soma-ck'
 ---
-

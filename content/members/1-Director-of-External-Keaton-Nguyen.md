@@ -5,8 +5,7 @@ teams_role:
   - Director
 teams:
   - External
-name: Victoria Genyuk
-email: info@ieeeconcordia.ca
-program: ELEC
+name: Keaton Nguyen
+email: keatonox@gmail.com
+linkedin: 'https://www.linkedin.com/in/keatonnguyen'
 ---
-

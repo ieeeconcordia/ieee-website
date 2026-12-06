@@ -1,12 +1,10 @@
 ---
 image: /avatar.webp
-role: Director of Community
+role: Director of Marketing
 teams_role:
   - Director
 teams:
-  - Community
-name: Chelsea Ingabire
+  - Marketing
+name: Tiffany Kuan
 email: info@ieeeconcordia.ca
-program: ELEC
 ---
-
