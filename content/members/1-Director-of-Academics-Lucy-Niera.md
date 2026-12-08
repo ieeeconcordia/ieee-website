@@ -7,5 +7,6 @@ teams:
   - Academics
 name: Lucy Niera
 email: info@ieeeconcordia.ca
-program: ELEC
+program: ''
 ---
+
